@@ -49,7 +49,7 @@ saved-state visualizations in the research project's figure materials. Both runs
 succeed. The intervention excludes 12 demonstrations while keeping the query,
 fitted modules, and normalizers fixed.
 
-Author details, citation, and reported results follow arXiv:2609.30134v1. Research
+Author details, citation, and reported results follow arXiv:2609.30134v2. Research
 paper content is available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 The **Code** button links to the research implementation at
